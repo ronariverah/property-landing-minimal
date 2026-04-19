@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Stop wasting time on admin. Get the system that generates 5-10 qualified property leads every week.">
+    <title>Get 5-10 Qualified Property Leads Per Week | Free System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --black: #000000;
+            --white: #ffffff;
+            --gray: #666666;
+            --light-gray: #f5f5f5;
+            --green: #00d084;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--black);
+            background: var(--white);
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Minimal Header */
+        header {
+            padding: 2rem 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .logo {
+            font-weight: 800;
+            font-size: 1.1rem;
+            letter-spacing: -0.5px;
+        }
+
+        /* Hero - Ultra Simple */
+        .hero {
+            padding: 4rem 0 3rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: -2px;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero .metric {
+            font-size: 1.3rem;
+            color: var(--gray);
+            margin-bottom: 3rem;
+        }
+
+        /* The One Thing */
+        .one-thing {
+            background: var(--black);
+            color: var(--white);
+            padding: 3rem;
+            border-radius: 4px;
+            margin-bottom: 4rem;
+        }
+
+        .one-thing h2 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.3;
+        }
+
+        .one-thing p {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 2rem;
+        }
+
+        /* Simple Form */
+        .form-box {
+            background: var(--light-gray);
+            padding: 2.5rem;
+            border-radius: 4px;
+            margin-bottom: 4rem;
+        }
+
+        .form-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .form-subtitle {
+            text-align: center;
+            color: var(--gray);
+            margin-bottom: 2rem;
+            font-size: 1rem;
+        }
+
+        .simple-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .simple-form input {
+            padding: 1rem;
+            font-size: 1rem;
+            border: 2px solid #ddd;
+            border-radius: 4px;
+            font-family: inherit;
+            background: var(--white);
+        }
+
+        .simple-form input:focus {
+            outline: none;
+            border-color: var(--black);
+        }
+
+        .btn-primary {
+            background: var(--green);
+            color: var(--black);
+            padding: 1.2rem;
+            font-size: 1.1rem;
+            font-weight: 700;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-family: inherit;
+            transition: opacity 0.2s;
+        }
+
+        .btn-primary:hover {
+            opacity: 0.9;
+        }
+
+        .form-note {
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--gray);
+            margin-top: 1rem;
+        }
+
+        /* Social Proof */
+        .proof {
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        .proof-stats {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 3rem;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        /* What You Get */
+        .what-you-get {
+            padding: 3rem 0;
+            border-top: 1px solid #eee;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .benefits-list {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .benefits-list li {
+            padding: 1rem 0;
+            padding-left: 2rem;
+            position: relative;
+            font-size: 1.1rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .benefits-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            font-weight: 700;
+            color: var(--green);
+        }
+
+        /* Footer */
+        footer {
+            padding: 3rem 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 0.9rem;
+            border-top: 1px solid #eee;
+        }
+
+        /* Success Message */
+        .success {
+            display: none;
+            background: var(--green);
+            color: var(--black);
+            padding: 1.5rem;
+            border-radius: 4px;
+            text-align: center;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .success.show {
+            display: block;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .one-thing {
+                padding: 2rem;
+            }
+
+            .form-box {
+                padding: 1.5rem;
+            }
+
+            .proof-stats {
+                flex-direction: column;
+                gap: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">PROPERTY SYSTEMS</div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>5-10 Qualified Leads.<br>Every Week.</h1>
+            <p class="metric">Without cold calling, door knocking, or burning cash on ads.</p>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="one-thing">
+            <h2>Most property investors are too busy doing admin to actually grow.</h2>
+            <p>You're stuck in spreadsheets, chasing leads manually, and drowning in follow-ups. Meanwhile, the investors who scale? They have a system that does it for them.</p>
+            <p><strong>This is that system.</strong></p>
+        </div>
+    </section>
+
+    <section class="container" id="download">
+        <div class="form-box">
+            <div class="form-title">Get The Free System</div>
+            <div class="form-subtitle">The exact 5-step framework used by property investors to automate lead generation.</div>
+            
+            <div id="success-msg" class="success">
+                ✓ Check your email. The system is on its way.
+            </div>
+
+            <form class="simple-form" id="opt-in-form">
+                <input type="text" id="name" name="name" placeholder="First Name" required>
+                <input type="email" id="email" name="email" placeholder="Email Address" required>
+                <button type="submit" class="btn-primary">Send Me The System →</button>
+                <p class="form-note">No spam. Unsubscribe anytime.</p>
+            </form>
+        </div>
+    </section>
+
+    <section class="container proof">
+        <div class="proof-stats">
+            <div class="stat">
+                <div class="stat-number">147</div>
+                <div class="stat-label">Downloads This Month</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">5-10</div>
+                <div class="stat-label">Leads Per Week (Avg)</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">70%</div>
+                <div class="stat-label">Less Admin Time</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container what-you-get">
+        <h2 class="section-title">What's Inside</h2>
+        <ul class="benefits-list">
+            <li>The Lead Magnet Blueprint (how to attract qualified investors without spending on ads)</li>
+            <li>Automated Follow-Up System (so leads don't fall through the cracks)</li>
+            <li>Deal Evaluation Framework (make faster, better decisions)</li>
+            <li>Portfolio Tracking System (manage everything in one place)</li>
+            <li>The One Metric That Predicts Success (most investors ignore this)</li>
+        </ul>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Property Systems. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('opt-in-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            
+            document.getElementById('success-msg').classList.add('show');
+            document.getElementById('opt-in-form').style.display = 'none';
+            
+            console.log('Form submitted:', { name, email });
+        });
+    </script>
+</body>
+</html>
