@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Proven systems for property investors to streamline operations, generate consistent leads, and scale their portfolio in England.">
+    <title>Property Investor Systems | Scale Your Portfolio with Proven Automation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1e40af;
+            --primary-dark: #1e3a8a;
+            --accent: #f59e0b;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --bg-light: #f9fafb;
+            --white: #ffffff;
+            --border: #e5e7eb;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: var(--white);
+        }
+
+        /* Header */
+        header {
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+            padding: 1.5rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);
+            color: var(--white);
+            padding: 5rem 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero .subheadline {
+            font-size: 1.35rem;
+            line-height: 1.6;
+            margin-bottom: 3rem;
+            opacity: 0.95;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Lead Magnet Section */
+        .lead-magnet {
+            background: var(--bg-light);
+            padding: 4rem 0;
+        }
+
+        .lead-magnet-box {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 3rem;
+            max-width: 700px;
+            margin: 0 auto;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            border: 1px solid var(--border);
+        }
+
+        .lead-magnet h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .lead-magnet-benefit {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            text-align: center;
+            line-height: 1.7;
+        }
+
+        .checklist {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .checklist li {
+            padding: 0.75rem 0;
+            padding-left: 2rem;
+            position: relative;
+            font-size: 1.05rem;
+            color: var(--text-dark);
+        }
+
+        .checklist li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #10b981;
+            font-weight: 700;
+            font-size: 1.3rem;
+        }
+
+        /* Form Styling */
+        .opt-in-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+            font-size: 0.95rem;
+        }
+
+        .form-group input {
+            padding: 0.9rem 1rem;
+            font-size: 1rem;
+            border: 2px solid var(--border);
+            border-radius: 6px;
+            font-family: inherit;
+            transition: border-color 0.2s;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        .cta-button {
+            background: var(--accent);
+            color: var(--white);
+            padding: 1.1rem 2rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+            margin-top: 0.5rem;
+        }
+
+        .cta-button:hover {
+            background: #d97706;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+        }
+
+        .privacy-note {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            text-align: center;
+            margin-top: 1rem;
+        }
+
+        /* Problems Section */
+        .problems {
+            padding: 5rem 0;
+            background: var(--white);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .problems-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .problem-card {
+            background: var(--bg-light);
+            padding: 2rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary);
+        }
+
+        .problem-card h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 0.75rem;
+        }
+
+        .problem-card p {
+            color: var(--text-light);
+            line-height: 1.7;
+        }
+
+        /* Solutions Section */
+        .solutions {
+            padding: 5rem 0;
+            background: var(--bg-light);
+        }
+
+        .solution-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .solution-card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            transition: transform 0.2s;
+        }
+
+        .solution-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+        }
+
+        .solution-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .solution-card h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+
+        .solution-card p {
+            color: var(--text-light);
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .solution-features {
+            list-style: none;
+        }
+
+        .solution-features li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+            color: var(--text-dark);
+            font-size: 0.95rem;
+        }
+
+        .solution-features li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        /* Authority Section */
+        .authority {
+            padding: 5rem 0;
+            background: var(--white);
+        }
+
+        .authority-content {
+            max-width: 800px;
+            margin: 3rem auto 0;
+        }
+
+        .authority-stat {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .stat-box {
+            text-align: center;
+            padding: 2rem;
+            background: var(--bg-light);
+            border-radius: 8px;
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            color: var(--text-light);
+            font-size: 1rem;
+        }
+
+        /* CTA Section */
+        .final-cta {
+            background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);
+            color: var(--white);
+            padding: 5rem 0;
+            text-align: center;
+        }
+
+        .final-cta h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+
+        .final-cta p {
+            font-size: 1.2rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.95;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button-white {
+            background: var(--white);
+            color: var(--primary);
+            padding: 1.2rem 3rem;
+            font-size: 1.2rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+            display: inline-block;
+            text-decoration: none;
+        }
+
+        .cta-button-white:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(255,255,255,0.3);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--text-dark);
+            color: var(--white);
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        footer p {
+            opacity: 0.8;
+            font-size: 0.95rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero .subheadline {
+                font-size: 1.1rem;
+            }
+
+            .lead-magnet-box {
+                padding: 2rem 1.5rem;
+            }
+
+            .section-header h2 {
+                font-size: 1.8rem;
+            }
+
+            .final-cta h2 {
+                font-size: 1.8rem;
+            }
+
+            .stat-number {
+                font-size: 2.5rem;
+            }
+        }
+
+        /* Success Message */
+        .success-message {
+            display: none;
+            background: #10b981;
+            color: white;
+            padding: 1.5rem;
+            border-radius: 6px;
+            text-align: center;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">OpenClaw Systems</div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Stop Drowning in Admin. Start Scaling Your Property Portfolio.</h1>
+            <p class="subheadline">Proven systems that property investors use to automate operations, generate consistent leads, and focus on what actually makes money.</p>
+        </div>
+    </section>
+
+    <section class="lead-magnet" id="download">
+        <div class="container">
+            <div class="lead-magnet-box">
+                <h2>Free Guide: The 5 Systems Every Property Investor Needs</h2>
+                <p class="lead-magnet-benefit">Learn the exact framework successful property investors use to cut admin time by 70% and generate predictable deal flow every month.</p>
+                
+                <ul class="checklist">
+                    <li>The Lead Generation System that brings qualified leads on autopilot</li>
+                    <li>Follow-up automation that converts without manual effort</li>
+                    <li>Deal evaluation framework (make faster, better decisions)</li>
+                    <li>Portfolio management structure that scales</li>
+                    <li>The one metric that predicts long-term success</li>
+                </ul>
+
+                <div id="success-msg" class="success-message">
+                    ✓ Success! Check your email for the guide.
+                </div>
+
+                <form class="opt-in-form" id="opt-in-form">
+                    <div class="form-group">
+                        <label for="name">First Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your first name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="Enter your email address">
+                    </div>
+                    <button type="submit" class="cta-button">Get Instant Access →</button>
+                    <p class="privacy-note">We respect your privacy. Unsubscribe anytime. No spam, ever.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="problems">
+        <div class="container">
+            <div class="section-header">
+                <h2>Sound Familiar?</h2>
+                <p>These are the roadblocks holding property investors back from real growth.</p>
+            </div>
+            <div class="problems-grid">
+                <div class="problem-card">
+                    <h3>⏱️ Buried in Admin</h3>
+                    <p>Spending 15+ hours a week on manual tasks, spreadsheets, and follow-ups that should be automated.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>📉 Inconsistent Deal Flow</h3>
+                    <p>Lead generation is random. Some months are great, others are silent. No predictable system in place.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>🤯 Overwhelmed by Tools</h3>
+                    <p>Bought every software, watched every course, but nothing fits together. More complexity, not clarity.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>🔄 Poor Follow-Up</h3>
+                    <p>Leads fall through the cracks. No structured system for nurturing prospects or staying top-of-mind.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>📊 Can't Scale</h3>
+                    <p>Everything depends on you. If you stop working, the business stops. No systems to delegate or automate.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>💸 Revenue Plateau</h3>
+                    <p>Working harder but not earning more. Stuck at the same income level despite putting in the hours.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="solutions">
+        <div class="container">
+            <div class="section-header">
+                <h2>Here's What Changes</h2>
+                <p>Stop working harder. Start working smarter with proven systems.</p>
+            </div>
+            <div class="solution-cards">
+                <div class="solution-card">
+                    <div class="solution-icon">🎯</div>
+                    <h3>Automated Lead Generation</h3>
+                    <p>Build systems that bring qualified leads to you every week without manual outreach or constant hustle.</p>
+                    <ul class="solution-features">
+                        <li>Multi-channel lead funnels</li>
+                        <li>Landing pages that convert</li>
+                        <li>SEO-optimized content strategies</li>
+                        <li>Follow-up sequences on autopilot</li>
+                    </ul>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">⚙️</div>
+                    <h3>Streamlined Operations</h3>
+                    <p>Cut admin time by 70% with workflows that handle repetitive tasks while you focus on high-value activities.</p>
+                    <ul class="solution-features">
+                        <li>Email automation systems</li>
+                        <li>Document templates & SOPs</li>
+                        <li>CRM setup & integration</li>
+                        <li>Deal tracking dashboards</li>
+                    </ul>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">📈</div>
+                    <h3>Scalable Framework</h3>
+                    <p>Build a business that grows without you being the bottleneck. Systems that run whether you're working or not.</p>
+                    <ul class="solution-features">
+                        <li>Delegation-ready processes</li>
+                        <li>Performance tracking metrics</li>
+                        <li>Scalable tech stack</li>
+                        <li>VA training materials</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="authority">
+        <div class="container">
+            <div class="section-header">
+                <h2>Built on Real Experience</h2>
+                <p>Systems developed through working with property investors across England.</p>
+            </div>
+            <div class="authority-content">
+                <div class="authority-stat">
+                    <div class="stat-box">
+                        <div class="stat-number">70%</div>
+                        <div class="stat-label">Average Admin Time Reduction</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">3x</div>
+                        <div class="stat-label">Lead Generation Increase</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">30+</div>
+                        <div class="stat-label">Systems Deployed</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="final-cta">
+        <div class="container">
+            <h2>Ready to Build Systems That Actually Work?</h2>
+            <p>Get the free guide and start automating your property business today.</p>
+            <a href="#download" class="cta-button-white">Download the Free Guide</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 OpenClaw Systems. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Form submission handler
+        document.getElementById('opt-in-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            
+            // Show success message
+            document.getElementById('success-msg').classList.add('show');
+            
+            // Hide form
+            document.getElementById('opt-in-form').style.display = 'none';
+            
+            // In production, this would send data to your email service provider
+            // For now, it just shows the success message
+            console.log('Form submitted:', { name, email });
+        });
+
+        // Smooth scroll for CTA buttons
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
